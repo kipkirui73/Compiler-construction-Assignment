@@ -1,0 +1,15 @@
+Bash commands
+
+flex find_verbs.l
+gcc lex.yy.c -o find_verbs
+./find_verbs input.txt
+
+
+Example 
+Input : This is a test. Be being been. I am going. 
+Output: VERB: is        
+        VERB: being        
+        VERB: been        
+		VERB: am 
+		
+Matching is lowercase only; add upper-case alternatives (or a case-insensitive option) if capitalised verbs must also be accepted.

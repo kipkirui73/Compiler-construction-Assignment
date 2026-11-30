@@ -1,0 +1,9 @@
+flex word_count.l
+gcc lex.yy.c -o word_count
+./word_count input.txt
+
+Example
+input: By any means neccesary.
+Ouput: 
+      Number of words : 4
+      Total size of words (chars) : 20

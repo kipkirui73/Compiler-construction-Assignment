@@ -1,0 +1,8 @@
+Run commands
+flex replace_abc.l
+gcc lex.yy.c -o replace_abc
+./replace_abc input.txt
+
+Example 
+Input : abc abcabc xabcy hello! 
+Output: ABC ABCABC xABCy hello!
